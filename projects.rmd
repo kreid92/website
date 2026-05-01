@@ -1,0 +1,33 @@
+---
+title: "Projects"
+---
+
+<div class="row">
+
+<div class="col-sm-6 mb-4">
+<a href="https://github.com/kreid92/521-heart-health" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View DATA 521 Database project">
+<div class="panel panel-default">
+<div class="panel-heading">
+<h3 class="panel-title">DATA 521 Database</h3>
+</div>
+<div class="panel-body">
+<p>A SQL database exploring trends and risk factors for heart health.</p>
+</div>
+</div>
+</a>
+</div>
+<div class="col-sm-6 mb-4">
+<a href="https://09stei-kirsten-reid.shinyapps.io/final_dashboard/" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="View DATA 555 Dashboard project">
+<div class="panel panel-default">
+<div class="panel-heading">
+<h3 class="panel-title">DATA 555 Dashboard</h3>
+</div>
+<div class="panel-body">
+<p>A Shiny dashboard exploring relationships between self-harm and gender-affirming hormone therapy among transgender individuals.</p>
+</div>
+</div>
+</a>
+</div>
+</div>
+
+

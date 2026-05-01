@@ -1,0 +1,28 @@
+name: "my-website"
+navbar:
+  left:
+  - text: Home
+    href: index.html
+    icon: fa-home
+  - text: About
+    href: about.html
+    icon: fa-book-open
+  - text: Projects
+    href: projects.html
+    icon: fa-computer
+  - text: Resume
+    href: files/resume_full.pdf
+    icon: fa-paperclip
+  right:
+  - href: https://github.com/kreid92
+    icon: fa-github
+  - href: https://www.linkedin.com/in/kirsten-reid/
+    icon: fa-linkedin
+output:
+  html_document:
+    theme:
+      version: 5
+      bootswatch: minty
+    css: style.css
+    includes: 
+      in_header: header.html

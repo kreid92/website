@@ -1,0 +1,20 @@
+---
+title: "Welcome!"
+---
+
+::: columns
+::: {.column width="50%" style="text-align: center;"}
+
+```{r, echo=FALSE, fig.align='center', out.width='100%'}
+knitr::include_graphics("images/profile.jpeg")
+```
+
+## Kirsten Reid
+
+:::
+
+::: {.column width="50%" style="text-align: left;"}
+
+I am a MSPH in Epidemiology graduate student. 
+
+:::
